@@ -39,6 +39,7 @@ nav:
       - 大模型开发: books/
       - 智能体开发: books/
       - 智能体模式: books/
+      - WorkBuddy: books/
   - 技术笔记:
       - WorkBuddy: notes/
       - SDD(规范驱动设计): notes/
