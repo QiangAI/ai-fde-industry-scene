@@ -42,10 +42,10 @@ nav:
     - WorkBuddy: books/workbuddy/index.md
   - 应用场景:
     - 职业教育: scenes/vocational_education/index.md
-    - 电力设备: scenes//index.md
-    - 软件与信息: scenes//index.md
-    - 医药与医疗设备: scenes//index.md
-    - 汽车与零配件: scenes//index.md
+    - 电力设备: scenes/electrical_equipment/index.md
+    - 软件与信息: scenes/software_information/index.md
+    - 医药与医疗设备: scenes/medicine_equipment/index.md
+    - 汽车与零配件: scenes/automobiles/index.md
   - 笔记与资料:
     - WorkBuddy: notes/index.md
     - SDD(规范驱动设计): notes/index.md
