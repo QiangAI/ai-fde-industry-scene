@@ -4,13 +4,10 @@
 
 ## 技术主题
 
-- **大模型开发**
-  - `以transformers框架为基础的大模型开发、训练与微调技术与应用。`
-- **智能体开发**
-  - `以langchain, langgraph框架为基础的大模型开发技术与应用。`
-- **智能体设计模式**[智能体设计模式](./books/agent_pattern/index.md)
-  - `以Google的21种智能体设计模式的应用。`
-- **WorkBuddy** [workbuddy](./books/workbuddy/index.md)
+- **大模型开发** - `以transformers框架为基础的大模型开发、训练与微调技术与应用。`
+- **智能体开发** - `以langchain, langgraph框架为基础的大模型开发技术与应用。`
+- [**智能体设计模式**](./books/agent_pattern/index.md) - `以Google的21种智能体设计模式的应用。`
+- [**WorkBuddy**](./books/workbuddy/index.md)
   - `讲解WorkBuddy平台的使用与开发，包括分组、任务、文件夹的管理，专家、技能、连接器、定时任务、助理、资料库、发现、智能体等功能的使用，以及ima指数库的构建与使用。`
 
 ## 应用场景

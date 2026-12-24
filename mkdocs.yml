@@ -36,16 +36,16 @@ theme:
 nav:
   - 首页: index.md
   - 技术基础:
-    - 大模型开发: books/
-    - 智能体开发: books/
-    - 智能体模式: books/
+    - 大模型开发: books/llms/index.md
+    - 智能体开发: books/agents/index.md
+    - 智能体模式: books/agent_pattern/index.md
     - WorkBuddy: books/workbuddy/index.md
   - 应用场景:
-    - 职业教育: scenes/
-    - 电力设备: scenes/
-    - 软件与信息: scenes/
-    - 医药与医疗设备: scenes/
-    - 汽车与零配件: scenes/
+    - 职业教育: scenes/vocational_education/index.md
+    - 电力设备: scenes//index.md
+    - 软件与信息: scenes//index.md
+    - 医药与医疗设备: scenes//index.md
+    - 汽车与零配件: scenes//index.md
   - 笔记与资料:
-    - WorkBuddy: notes/
-    - SDD(规范驱动设计): notes/
+    - WorkBuddy: notes/index.md
+    - SDD(规范驱动设计): notes/index.md
