@@ -35,11 +35,17 @@ theme:
 # 不写 nav 的话，MkDocs 会自动扫描 docs/ 目录的文件夹结构来生成导航
 nav:
   - 首页: index.md
-  - 技术专题:
-      - 大模型开发: books/
-      - 智能体开发: books/
-      - 智能体模式: books/
-      - WorkBuddy: books/
-  - 技术笔记:
+  - 技术基础:
+    - 大模型开发: books/
+    - 智能体开发: books/
+    - 智能体模式: books/
+    - WorkBuddy: books/
+  - 应用场景:
+    - 教育: scenes/
+    - 电力设备制造: scenes/
+    - 软件与信息: scenes/
+    - 医药与医疗设备: scenes/
+    - 汽车与零配件: scenes/
+  - 笔记与资料:
       - WorkBuddy: notes/
       - SDD(规范驱动设计): notes/
