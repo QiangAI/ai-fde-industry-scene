@@ -1,0 +1,44 @@
+# 站点名称
+site_name: 大模型与智能体
+site_url: https://yangqiang.github.io/llm_agent
+
+# 版权信息（显示在页脚）
+copyright: Copyright ©  2026 杨强
+
+# 搜索行为（默认即可）
+# search: {}
+
+# 主题配置
+theme:
+  name: material                    # 使用 Material 主题（需先 pip install mkdocs-material）
+  language: zh                      # 界面语言改为中文
+  palette:                          # 明暗模式配置
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: 
+        icon: material/weather-sunny
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/weather-night
+        name: 切换到浅色模式
+  features:                         # 启用的高级特性
+    - navigation.tracking           # 自动高亮当前阅读章节
+    - search.suggest                # 搜索建议
+    - search.highlight              # 搜索结果高亮
+    - content.code.copy             # 代码块一键复制
+  icon:
+    logo: material/dog              # 左上角 logo（用 Material 内置图标，换成你自己的 svg 也行）
+
+# ========== 顶部导航（多级） ==========
+# 不写 nav 的话，MkDocs 会自动扫描 docs/ 目录的文件夹结构来生成导航
+nav:
+  - 首页: index.md
+  - 技术专题:
+      - 大模型开发: books/
+      - 智能体开发: books/
+      - 智能体模式: books/
+  - 技术笔记:
+      - WorkBuddy: notes/
+      - SDD(规范驱动设计): notes/
