@@ -30,7 +30,10 @@ theme:
     - content.code.copy             # 代码块一键复制
   icon:
     logo: material/dog              # 左上角 logo（用 Material 内置图标，换成你自己的 svg 也行）
+  copyright: "Copyright ©  2026 百千维人工智能教育"
 
+extra:
+  generator: false
 # ========== 顶部导航（多级） ==========
 # 不写 nav 的话，MkDocs 会自动扫描 docs/ 目录的文件夹结构来生成导航
 nav:
