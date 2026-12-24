@@ -41,11 +41,11 @@ nav:
     - 智能体模式: books/
     - WorkBuddy: books/
   - 应用场景:
-    - 教育: scenes/
-    - 电力设备制造: scenes/
+    - 职业教育: scenes/
+    - 电力设备: scenes/
     - 软件与信息: scenes/
     - 医药与医疗设备: scenes/
     - 汽车与零配件: scenes/
   - 笔记与资料:
-      - WorkBuddy: notes/
-      - SDD(规范驱动设计): notes/
+    - WorkBuddy: notes/
+    - SDD(规范驱动设计): notes/

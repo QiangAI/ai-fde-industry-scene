@@ -4,14 +4,19 @@
 
 ## 技术主题
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+- `大模型开发` - 以transformers框架为基础的大模型开发、训练与微调技术与应用.
+- `智能体开发` - 以langchain, langgraph框架为基础的大模型开发技术与应用
+- `智能体设计模式` - 以Google的21种智能体设计模式的应用
+- `WorkBuddy` - 讲解WorkBuddy平台的使用与开发，包括分组、任务、文件夹的管理，专家、技能、连接器、定时任务、助理、资料库、发现、智能体等功能的使用，以及ima指数库的构建与使用。
 
-## 技术笔记
+## 应用场景
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+- `职业教育` - 职业教育垂类领域的FDE场景、解决方案与智能体建设
+- `电力设备` - 电力设备制造垂类领域的FDE场景、解决方案与智能体建设
+- `软件与信息` - 软件与信息类领域的FDE场景、解决方案与智能体建设
+- `医药与医疗设备` - 医药与医疗设备制造垂类领域的FDE场景、解决方案与智能体建设
+- `汽车与零配件` - 汽车与零配件垂类领域的FDE场景、解决方案与智能体建设
+
+## 笔记与资料
+
+- (暂无)
