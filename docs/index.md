@@ -21,3 +21,5 @@
 ## FDE资料
 
 - [**Orca平台**](./tools/orca/README.md) - `多智能体编排的运行时框架，不生产智能，只给智能立规矩，可以实现工位隔离、多智能体编排、可编程接口、观察与质检、分发与触达`
+- [DeepSeek Harness平台](tools/dsh/README.md) - `**DSH 是一个「一切皆插件」的 Agent 运行时**：它不是一个固定的 AI 编程工具，而是一套可被拆开、替换、重新组装的 Agent 基础设施。模型适配器、工具注册表、会话日志、上下文压缩、甚至 Agent 主循环本身，都是可以挂载或拔掉的插件。`
+- [Electron打包Web为exe] (tools/electron/Electron+Mkdocs打包手册.md) - `让你用 Web 技术（HTML/CSS/JS）开发能在 Windows、macOS、Linux 上运行的桌面应用，无需学习 C++、Swift 等原生语言`

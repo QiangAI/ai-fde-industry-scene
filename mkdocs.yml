@@ -59,3 +59,4 @@ nav:
   - FDE工具与框架:
     - Orca平台: tools/orca/README.md
     - DeepSeek Harness平台: tools/dsh/README.md
+    - Electron包Web为exe: tools/electron/Electron+Mkdocs打包手册.md

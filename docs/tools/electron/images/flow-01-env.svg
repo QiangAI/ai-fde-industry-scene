@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="600" viewBox="0 0 880 600" font-family="'Microsoft YaHei','微软雅黑',system-ui,sans-serif">
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3.2" orient="auto"><path d="M0,0 L8,3.2 L0,6.4 z" fill="#5a7fa6"/></marker></defs>
+<rect x="0" y="0" width="880" height="600" fill="#f7fafd" rx="10"/>
+<rect x="0" y="0" width="880" height="44" fill="#e3eefb" rx="10"/>
+<rect x="0" y="30" width="880" height="14" fill="#e3eefb"/>
+<text x="60.0" y="29" font-size="16" font-weight="700" fill="#1f4e79">任务一 操作流程：环境与项目认知</text>
+<rect x="60.0" y="64" width="760" height="64" rx="10" fill="#eef4fb" stroke="#1f4e79" stroke-width="1.4"/>
+<rect x="60.0" y="76" width="5" height="40" rx="2.5" fill="#1f4e79"/>
+<circle cx="102.0" cy="96.0" r="15" fill="#1f4e79" opacity="0.92"/>
+<text x="102.0" y="101.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="132.0" y="91" font-size="14.5" font-weight="700" fill="#1b2b3a">打开 PowerShell 并进入工作目录</text>
+<text x="132.0" y="112" font-size="12.5" fill="#4a5f74">cd F:\14Electron，确认当前目录就是 MkDocs 项目根目录</text>
+<line x1="440.0" y1="132" x2="440.0" y2="150" stroke="#5a7fa6" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="60.0" y="158" width="760" height="64" rx="10" fill="#eef4fb" stroke="#1f4e79" stroke-width="1.4"/>
+<rect x="60.0" y="170" width="5" height="40" rx="2.5" fill="#1f4e79"/>
+<circle cx="102.0" cy="190.0" r="15" fill="#1f4e79" opacity="0.92"/>
+<text x="102.0" y="195.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="132.0" y="185" font-size="14.5" font-weight="700" fill="#1b2b3a">核对 Python 与 MkDocs 版本</text>
+<text x="132.0" y="206" font-size="12.5" fill="#4a5f74">python --version、python -m mkdocs --version，确认 1.6.x 可用</text>
+<line x1="440.0" y1="226" x2="440.0" y2="244" stroke="#5a7fa6" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="60.0" y="252" width="760" height="64" rx="10" fill="#eef4fb" stroke="#1f4e79" stroke-width="1.4"/>
+<rect x="60.0" y="264" width="5" height="40" rx="2.5" fill="#1f4e79"/>
+<circle cx="102.0" cy="284.0" r="15" fill="#1f4e79" opacity="0.92"/>
+<text x="102.0" y="289.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="132.0" y="279" font-size="14.5" font-weight="700" fill="#1b2b3a">核对站点主题依赖</text>
+<text x="132.0" y="300" font-size="12.5" fill="#4a5f74">pip show mkdocs-material，确认 Material 主题已安装</text>
+<line x1="440.0" y1="320" x2="440.0" y2="338" stroke="#5a7fa6" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="60.0" y="346" width="760" height="64" rx="10" fill="#fdf1f0" stroke="#c0392b" stroke-width="1.4"/>
+<rect x="60.0" y="358" width="5" height="40" rx="2.5" fill="#c0392b"/>
+<circle cx="102.0" cy="378.0" r="15" fill="#c0392b" opacity="0.92"/>
+<text x="102.0" y="383.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="132.0" y="373" font-size="14.5" font-weight="700" fill="#1b2b3a">核对 Node 与 npm 版本</text>
+<text x="132.0" y="394" font-size="12.5" fill="#4a5f74">node --version、npm --version，Electron 需要 Node 18 以上</text>
+<line x1="440.0" y1="414" x2="440.0" y2="432" stroke="#5a7fa6" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="60.0" y="440" width="760" height="64" rx="10" fill="#eef4fb" stroke="#1f4e79" stroke-width="1.4"/>
+<rect x="60.0" y="452" width="5" height="40" rx="2.5" fill="#1f4e79"/>
+<circle cx="102.0" cy="472.0" r="15" fill="#1f4e79" opacity="0.92"/>
+<text x="102.0" y="477.0" font-size="14" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="132.0" y="467" font-size="14.5" font-weight="700" fill="#1b2b3a">记录项目结构现状</text>
+<text x="132.0" y="488" font-size="12.5" fill="#4a5f74">确认 mkdocs.yml 与 docs 目录齐备，此时还没有 site 目录</text>
+<text x="60.0" y="582" font-size="12" fill="#4a5f74">产出：一份可用的构建环境清单；此时 site 产物还不存在。</text>
+</svg>
