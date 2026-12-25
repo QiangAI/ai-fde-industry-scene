@@ -30,6 +30,13 @@ theme:
     - content.code.copy             # 代码块一键复制
   icon:
     logo: material/dog              # 左上角 logo（用 Material 内置图标，换成你自己的 svg 也行）
+
+markdown_extensions:
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
     
 extra:
   generator: false
