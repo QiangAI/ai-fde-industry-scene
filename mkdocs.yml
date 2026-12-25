@@ -49,4 +49,5 @@ nav:
     - 软件与信息: scenes/software_information/index.md
     - 医药与医疗设备: scenes/medicine_equipment/index.md
     - 汽车与零配件: scenes/automobiles/index.md
-  
+  - FDE工具与框架:
+    -  Orca平台: tools/orca/README.md
